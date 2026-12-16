@@ -100,13 +100,6 @@ GitHub Pages 約 1 分鐘後自動更新，CDN 可能再延遲數十秒。
 2. 打開 `index.html`，搜尋 `PAYPAL_HANDLE`
 3. 把該行改成你的用戶名，例如：
 
-   ```js
-   var PAYPAL_HANDLE = 'hogame';        // 對應 https://paypal.me/hogame
-   var PAYPAL_CURRENCY = 'HKD';         // 金額按鈕以此幣別結算
-   ```
-
-4. 存檔重新上傳即可。金額按鈕會產生 `paypal.me/hogame/50HKD` 這類連結，訪客點「自訂」則只帶到你的收款頁
-
 注意事項：
 
 - 頁面上只露出 `paypal.me` 用戶名，不會露出你的電郵或電話
