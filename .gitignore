@@ -1,0 +1,6 @@
+_data/Unihan.zip
+_data/Unihan_IRGSources.txt
+*.zip
+try-*.png
+m*-*.png
+rs-*.png
